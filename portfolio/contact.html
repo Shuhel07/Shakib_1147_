@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Shuhel Kamal Shakib</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="p-contact">
+  <header>
+    <div class="logo">Shakib &middot; Campus Line</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <p class="eyebrow">Contact</p>
+      <h1>Let's <mark>talk</mark></h1>
+    </div>
+    <div class="contact">
+    <section class="aside">
+      <h2>Got a question or feedback?</h2>
+      <p>Fill in the form, pick your interests and tell me how you would like to be contacted.</p>
+      <p><strong>Email:</strong><br><a href="mailto:Shuhelkamal3@gmail.com">Shuhelkamal3@gmail.com</a></p>
+      <p><strong>Phone:</strong><br><a href="tel:+8801845777853">01845-777853</a></p>
+    </section>
+    <section>
+      <h2>Send a Message</h2>
+      <form onsubmit="alert('Thank you! This is a demo form, so nothing is sent.'); return false;">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message or Feedback</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <fieldset>
+          <legend>Interests</legend>
+          <label><input type="checkbox" name="interest" value="web"> Web Design</label>
+          <label><input type="checkbox" name="interest" value="programming"> Programming</label>
+          <label><input type="checkbox" name="interest" value="database"> Database</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred Contact Method</legend>
+          <label><input type="radio" name="method" value="email" checked> Email</label>
+          <label><input type="radio" name="method" value="phone"> Phone</label>
+        </fieldset>
+
+        <label for="department">Department</label>
+        <select id="department" name="department" required>
+          <option value="">Select a department</option>
+          <option>Computer Science and Engineering</option>
+          <option>Software Engineering</option>
+          <option>Electrical and Electronic Engineering</option>
+          <option>Business Administration</option>
+          <option>Other</option>
+        </select>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="alert('Hello! Thanks for visiting my portfolio.')">Alert</button>
+      </form>
+    </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Shuhel Kamal Shakib. All rights reserved.</p>
+  </footer>
+</body>
+</html>
